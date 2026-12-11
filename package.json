@@ -6,7 +6,9 @@
   "type": "module",
   "scripts": {
     "postinstall": "node scripts/postinstall.js",
-    "start": "node index.js"
+    "start": "node index.js",
+    "fix": "git pull --ff-only && npm install",
+    "rfix": "git pull --ff-only && npm install && npm start"
   },
   "imports": {
     "#serialize": "./lib/serialize.js",
